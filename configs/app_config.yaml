@@ -1,0 +1,54 @@
+app:
+  name: "Vietnamese Receipt Extraction API"
+  environment: "local"
+  debug: false
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  health_path: "/health"
+  predict_path: "/predict"
+
+upload:
+  max_file_size_mb: 10
+  allowed_extensions:
+    - ".jpg"
+    - ".jpeg"
+    - ".png"
+  allowed_mime_types:
+    - "image/jpeg"
+    - "image/png"
+
+preprocessing:
+  max_dimension_px: 1600
+  convert_grayscale: true
+  apply_threshold: true
+  denoise: false
+
+ocr:
+  engine: "mock"
+  language:
+    - "vi"
+    - "en"
+  min_confidence: 0.5
+
+extraction:
+  document_type: "receipt"
+  default_currency: "VND"
+  date_formats:
+    - "%d/%m/%Y"
+    - "%d-%m-%Y"
+    - "%Y-%m-%d"
+  total_keywords:
+    - "tong cong"
+    - "tong tien"
+    - "thanh toan"
+    - "total"
+  warning_on_missing_fields: true
+
+response:
+  include_raw_text: true
+  include_warnings: true
+  default_confidence:
+    ocr: 0.0
+    extraction: 0.0

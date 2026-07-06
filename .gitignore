@@ -1,0 +1,12 @@
+# Local tooling / generated metadata
+.agents/
+.codegraph/
+.cursor/
+PLAN.md
+START_TO_FINISH_GUIDE.md
+
+# Python runtime caches
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
