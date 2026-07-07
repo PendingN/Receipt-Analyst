@@ -1,0 +1,13 @@
+{
+  "document_type": "receipt",
+  "merchant": "WINMART",
+  "date": "2026-07-04",
+  "total_amount": 185000,
+  "currency": "VND",
+  "raw_text": "WINMART\nNgay: 04/07/2026\nTong cong: 185.000 VND",
+  "confidence": {
+    "ocr": 0.87,
+    "extraction": 1.0
+  },
+  "warnings": []
+}
